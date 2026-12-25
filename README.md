@@ -78,7 +78,7 @@ Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier t
 ## GitHub activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantSingh359&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages for NishantSingh359" />
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantSingh359&layout=compact&card_width=900&theme=tokyonight&hide_border=true" alt="Most used languages for NishantSingh359" />
 </div>
 
 ## Connect
