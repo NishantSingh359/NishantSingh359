@@ -64,32 +64,32 @@ Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier t
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/NishantSingh359/Sales_Customers_Product_Trends"><img src="https://raw.githubusercontent.com/NishantSingh359/Sales_Customers_Product_Trends/main/figures/Revenue%20by%20Year.jpg" alt="Revenue by year chart from the sales analysis project" width="100%" /></a>
-      <h3>📈 Sales, Customer &amp; Product Analysis</h3>
-      <p>Python analysis of sales trends, repeat customers, customer value, and product performance.</p>
-      <p><a href="https://github.com/NishantSingh359/Sales_Customers_Product_Trends">Open project ↗</a></p>
-      <p><img src="https://img.shields.io/badge/Project%20finding-85.6%25%20repeat%20rate-1f6feb?style=flat-square" alt="Project finding: 85.6 percent repeat customer rate" /></p>
+      <h3><a href="https://github.com/NishantSingh359/Sales_Customers_Product_Trends">📈 Sales, Customer &amp; Product Analysis</a></h3>
+      <p>Explore sales trends, customer behavior, and product performance with Python.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/NishantSingh359/MSSQL-Data-Warehouse"><img src="https://github.com/user-attachments/assets/96c13707-ed0e-4752-b738-15347e00c0f9" alt="Data warehouse architecture diagram" width="100%" /></a>
-      <h3>🏗️ SQL Data Warehouse</h3>
-      <p>A Microsoft SQL Server warehouse project covering architecture, ETL planning, Medallion layers, and a dimensional data mart.</p>
-      <p><a href="https://github.com/NishantSingh359/MSSQL-Data-Warehouse">Explore the warehouse ↗</a></p>
-      <p><img src="https://img.shields.io/badge/Architecture-Bronze%20%E2%86%92%20Silver%20%E2%86%92%20Gold-8957e5?style=flat-square" alt="Bronze to Silver to Gold architecture" /></p>
+      <h3><a href="https://github.com/NishantSingh359/MSSQL-Data-Warehouse">🏗️ SQL Data Warehouse</a></h3>
+      <p>Build a Microsoft SQL Server warehouse with Medallion layers and dimensional modeling.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/NishantSingh359/Sales_Customer_Product_Dashboard"><img src="https://github.com/user-attachments/assets/0e699488-5d6c-4d8a-b4f7-6242968ac975" alt="Sales dashboard preview" width="100%" /></a>
-      <h3>📊 Sales Dashboard</h3>
-      <p>A Streamlit dashboard with focused views for sales, customers, and products.</p>
-      <p><a href="https://nishantsingh359-sales-dashboard-app-budvdm.streamlit.app/">Try the live dashboard ↗</a> · <a href="https://github.com/NishantSingh359/Sales_Customer_Product_Dashboard">Source ↗</a></p>
+      <h3><a href="https://github.com/NishantSingh359/Sales_Customer_Product_Dashboard">📊 Sales Dashboard</a></h3>
+      <p>Explore sales, customer, and product views in an interactive Streamlit dashboard.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/NishantSingh359/Advance-Data-Analytics"><img src="https://github.com/user-attachments/assets/8b10bb28-a254-4aec-b3fe-171bbb1a1d73" alt="Advanced data analytics project preview" width="100%" /></a>
-      <h3>🧠 Advanced Data Analytics</h3>
-      <p>A collection of analysis patterns: trends, cumulative analysis, performance, segmentation, and reporting.</p>
-      <p><a href="https://github.com/NishantSingh359/Advance-Data-Analytics">Browse the analysis ↗</a></p>
+      <h3><a href="https://github.com/NishantSingh359/Advance-Data-Analytics">🧠 Advanced Data Analytics</a></h3>
+      <p>Practice trend, cumulative, performance, and segmentation analysis.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/NishantSingh359/Exploratory_Data_Analysis-EDA">🔎 Exploratory Data Analysis</a></h3>
+      <p>Use SQL to explore database structure, measures, magnitude, and rankings.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/NishantSingh359/DockPaste">🎈 DockPaste</a></h3>
+      <p>A fun Python and PySide6 clipboard shelf for keeping copied items close at hand.</p>
     </td>
   </tr>
 </table>
@@ -97,12 +97,7 @@ Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier t
 ## GitHub activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=NishantSingh359&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats for NishantSingh359" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantSingh359&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages for Nishantsingh359" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NishantSingh359&bg_color=0d1117&color=79c0ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantSingh359&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages for NishantSingh359" />
 </div>
 
 ## Connect
@@ -111,18 +106,6 @@ Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier t
   <a href="https://www.linkedin.com/in/nishantsinghinfo"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://www.kaggle.com/nishantsinghpro"><img src="https://img.shields.io/badge/Kaggle-Find%20me-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Find me on Kaggle" /></a>
   <a href="mailto:singhnishant414243@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
-</p>
-
----
-
-## 🎈 A fun build: DockPaste
-
-A little side project outside analytics: a Python + PySide6 clipboard shelf for keeping copied text, links, files, and images within easy reach.
-
-<p align="center">
-  <a href="https://github.com/NishantSingh359/DockPaste"><img src="https://raw.githubusercontent.com/NishantSingh359/DockPaste/main/doc/dockpaste.png" alt="DockPaste clipboard shelf" width="85%" /></a>
-  <br />
-  <a href="https://github.com/NishantSingh359/DockPaste"><img src="https://img.shields.io/badge/Explore-DockPaste-238636?style=for-the-badge&logo=github&logoColor=white" alt="Explore DockPaste" /></a>
 </p>
 
 <p align="center"><i>Thanks for stopping by — pick a project, open a dashboard, or come say hello.</i></p>
