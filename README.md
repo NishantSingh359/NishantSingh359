@@ -17,8 +17,6 @@
 
 Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier to understand and act on. My projects span Python analysis, SQL exploration and data warehousing, and dashboards that put the results in view.
 
-**My workflow:** explore the question → prepare and analyze the data → visualize the finding → make the story clear.
-
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Data%20Analytics-1f6feb?style=flat-square" alt="Focus: Data Analytics" />
   <img src="https://img.shields.io/badge/Currently%20building-Analytics%20projects-238636?style=flat-square" alt="Currently building analytics projects" />
@@ -39,41 +37,6 @@ Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier t
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzExMSIgZD0iTTMgMTNoNHY4SDN6bTctNmg0djE0aC00em03LTRoNHYxOGgtNHoiLz48L3N2Zz4%3D&logoColor=111111" alt="Power BI" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTYgNGgxMnYxNkg2ek05IDlsNiA2bTAtNi02IDYiLz48L3N2Zz4%3D&logoColor=white" alt="Excel" />
 </p>
-
-## Selected projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NishantSingh359/Sales_Customers_Product_Trends">📈 Sales, Customer &amp; Product Analysis</a></h3>
-      <p>Explore sales trends, customer behavior, and product performance with Python.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NishantSingh359/MSSQL-Data-Warehouse">🏗️ SQL Data Warehouse</a></h3>
-      <p>Build a Microsoft SQL Server warehouse with Medallion layers and dimensional modeling.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NishantSingh359/Sales_Customer_Product_Dashboard">📊 Sales Dashboard</a></h3>
-      <p>Explore sales, customer, and product views in an interactive Streamlit dashboard.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NishantSingh359/Advance-Data-Analytics">🧠 Advanced Data Analytics</a></h3>
-      <p>Practice trend, cumulative, performance, and segmentation analysis.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NishantSingh359/Exploratory_Data_Analysis-EDA">🔎 Exploratory Data Analysis</a></h3>
-      <p>Use SQL to explore database structure, measures, magnitude, and rankings.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NishantSingh359/DockPaste">🎈 DockPaste</a></h3>
-      <p>A fun Python and PySide6 clipboard shelf for keeping copied items close at hand.</p>
-    </td>
-  </tr>
-</table>
 
 ## GitHub activity
 
