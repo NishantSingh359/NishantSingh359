@@ -7,14 +7,6 @@
 </div>
 
 <p align="center">
-  <a href="#about-me"><img src="https://img.shields.io/badge/01%20About-0d1117?style=for-the-badge&logoColor=58a6ff" alt="About me" /></a>
-  <a href="#toolbox"><img src="https://img.shields.io/badge/02%20Toolbox-0d1117?style=for-the-badge" alt="Toolbox" /></a>
-  <a href="#selected-projects"><img src="https://img.shields.io/badge/03%20Projects-0d1117?style=for-the-badge" alt="Selected projects" /></a>
-  <a href="#github-activity"><img src="https://img.shields.io/badge/04%20Activity-0d1117?style=for-the-badge" alt="GitHub activity" /></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/05%20Connect-0d1117?style=for-the-badge" alt="Connect" /></a>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/nishantsinghinfo"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.kaggle.com/nishantsinghpro"><img src="https://img.shields.io/badge/Kaggle-Explore-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
   <a href="https://github.com/NishantSingh359/NishantsPortfolio"><img src="https://img.shields.io/badge/Portfolio-Open-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
@@ -47,17 +39,6 @@ Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier t
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
 </p>
-
-<details>
-  <summary><b>See the kinds of questions I explore</b></summary>
-  <br />
-  <ul>
-    <li>How are sales, revenue, and profit changing over time?</li>
-    <li>Which customers and products contribute most to performance?</li>
-    <li>How can raw tables become a clean warehouse and useful data marts?</li>
-    <li>What is the clearest way to present an analysis in a dashboard?</li>
-  </ul>
-</details>
 
 ## Selected projects
 
@@ -108,4 +89,3 @@ Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier t
   <a href="mailto:singhnishant414243@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 </p>
 
-<p align="center"><i>Thanks for stopping by — pick a project, open a dashboard, or come say hello.</i></p>
