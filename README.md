@@ -27,22 +27,18 @@ Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier t
 
 ## Toolbox
 
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://api.iconify.design/simple-icons/python.svg?color=%233776AB" width="32" height="32" alt="Python icon" /><br /><sub>Python</sub></td>
-    <td align="center"><img src="https://api.iconify.design/simple-icons/pandas.svg?color=%23150458" width="32" height="32" alt="Pandas icon" /><br /><sub>Pandas</sub></td>
-    <td align="center"><img src="https://api.iconify.design/simple-icons/numpy.svg?color=%23013243" width="32" height="32" alt="NumPy icon" /><br /><sub>NumPy</sub></td>
-    <td align="center"><img src="https://api.iconify.design/mdi/chart-line.svg?color=%2311557C" width="32" height="32" alt="Matplotlib chart icon" /><br /><sub>Matplotlib</sub></td>
-    <td align="center"><img src="https://api.iconify.design/mdi/chart-bar.svg?color=%234AA394" width="32" height="32" alt="Seaborn chart icon" /><br /><sub>Seaborn</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://api.iconify.design/simple-icons/plotly.svg?color=%233F4F75" width="32" height="32" alt="Plotly icon" /><br /><sub>Plotly</sub></td>
-    <td align="center"><img src="https://api.iconify.design/simple-icons/streamlit.svg?color=%23FF4B4B" width="32" height="32" alt="Streamlit icon" /><br /><sub>Streamlit</sub></td>
-    <td align="center"><img src="https://api.iconify.design/simple-icons/mysql.svg?color=%234479A1" width="32" height="32" alt="MySQL icon" /><br /><sub>MySQL</sub></td>
-    <td align="center"><img src="https://api.iconify.design/simple-icons/powerbi.svg?color=%23F2C811" width="32" height="32" alt="Power BI icon" /><br /><sub>Power BI</sub></td>
-    <td align="center"><img src="https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346" width="32" height="32" alt="Excel icon" /><br /><sub>Excel</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgMTloMTh2Mkgzem0xLTIgNS02IDQgMyA2LTggMiAxLTcgMTAtNC0zLTQgNXoiLz48L3N2Zz4%3D&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgMThoM1Y5SDN6bTUgMGgzVjVIOHptNSAwaDN2LTZoLTN6bTUgMGgzVjNoLTN6TTIgMjBoMjB2MUgyeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzExMSIgZD0iTTMgMTNoNHY4SDN6bTctNmg0djE0aC00em03LTRoNHYxOGgtNHoiLz48L3N2Zz4%3D&logoColor=111111" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTYgNGgxMnYxNkg2ek05IDlsNiA2bTAtNi02IDYiLz48L3N2Zz4%3D&logoColor=white" alt="Excel" />
+</p>
 
 ## Selected projects
 
