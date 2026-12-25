@@ -27,18 +27,22 @@ Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier t
 
 ## Toolbox
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="https://api.iconify.design/simple-icons/python.svg?color=%233776AB" width="32" height="32" alt="Python icon" /><br /><sub>Python</sub></td>
+    <td align="center"><img src="https://api.iconify.design/simple-icons/pandas.svg?color=%23150458" width="32" height="32" alt="Pandas icon" /><br /><sub>Pandas</sub></td>
+    <td align="center"><img src="https://api.iconify.design/simple-icons/numpy.svg?color=%23013243" width="32" height="32" alt="NumPy icon" /><br /><sub>NumPy</sub></td>
+    <td align="center"><img src="https://api.iconify.design/mdi/chart-line.svg?color=%2311557C" width="32" height="32" alt="Matplotlib chart icon" /><br /><sub>Matplotlib</sub></td>
+    <td align="center"><img src="https://api.iconify.design/mdi/chart-bar.svg?color=%234AA394" width="32" height="32" alt="Seaborn chart icon" /><br /><sub>Seaborn</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://api.iconify.design/simple-icons/plotly.svg?color=%233F4F75" width="32" height="32" alt="Plotly icon" /><br /><sub>Plotly</sub></td>
+    <td align="center"><img src="https://api.iconify.design/simple-icons/streamlit.svg?color=%23FF4B4B" width="32" height="32" alt="Streamlit icon" /><br /><sub>Streamlit</sub></td>
+    <td align="center"><img src="https://api.iconify.design/simple-icons/mysql.svg?color=%234479A1" width="32" height="32" alt="MySQL icon" /><br /><sub>MySQL</sub></td>
+    <td align="center"><img src="https://api.iconify.design/simple-icons/powerbi.svg?color=%23F2C811" width="32" height="32" alt="Power BI icon" /><br /><sub>Power BI</sub></td>
+    <td align="center"><img src="https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346" width="32" height="32" alt="Excel icon" /><br /><sub>Excel</sub></td>
+  </tr>
+</table>
 
 ## Selected projects
 
