@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Learning+Data+Analytics;Python+%7C+SQL+%7C+Power+BI;Turning+data+into+clear+stories" alt="Learning Data Analytics | Python, SQL, Power BI | Turning data into clear stories" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Learning+Data+Analytics;Python+%7C+SQL+%7C+Power+BI;Turning+data+into+clear+stories" alt="Learning Data Analytics | Python, My SQL, Power BI | Turning data into clear stories" />
 </div>
 
 <p align="center">
