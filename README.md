@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Learning+Data+Analytics;Python+%7C+SQL+%7C+Power+BI;Turning+data+into+clear+stories" alt="Learning Data Analytics | Python, My SQL, Power BI | Turning data into clear stories" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Learning+Data+Analytics;Python+%7C+SQL+%7C+Power+BI;Turning+data+into+clear+stories" alt="Learning Data Analytics | Python, My SQL, Power BI, Excel | Turning data into clear stories" />
 </div>
 
 <p align="center">
@@ -17,8 +17,6 @@
 
 Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier to understand and act on. My projects span Python analysis, SQL exploration and data warehousing, and dashboards that put the results in view.
 
-## Toolbox
-
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
@@ -31,8 +29,6 @@ Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier t
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzExMSIgZD0iTTMgMTNoNHY4SDN6bTctNmg0djE0aC00em03LTRoNHYxOGgtNHoiLz48L3N2Zz4%3D&logoColor=111111" alt="Power BI" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTYgNGgxMnYxNkg2ek05IDlsNiA2bTAtNi02IDYiLz48L3N2Zz4%3D&logoColor=white" alt="Excel" />
 </p>
-
-## GitHub activity
 
 <div align="center">
   <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantSingh359&layout=compact&card_width=900&theme=tokyonight&hide_border=true" alt="Most used languages for NishantSingh359" />
