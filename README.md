@@ -17,12 +17,6 @@
 
 Hey, I'm **Nishant** — a Data Analytics learner who likes making data easier to understand and act on. My projects span Python analysis, SQL exploration and data warehousing, and dashboards that put the results in view.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Data%20Analytics-1f6feb?style=flat-square" alt="Focus: Data Analytics" />
-  <img src="https://img.shields.io/badge/Currently%20building-Analytics%20projects-238636?style=flat-square" alt="Currently building analytics projects" />
-  <img src="https://img.shields.io/badge/Also%20into-Python%20tools-8957e5?style=flat-square" alt="Also interested in Python tools" />
-</p>
-
 ## Toolbox
 
 <p align="center">
